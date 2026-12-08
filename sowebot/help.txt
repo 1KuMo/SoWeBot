@@ -1,26 +1,26 @@
-requests (GET):
-    requests et http methods : 
+requests (GET) :
+    requests et http methods :
         https://www.datacamp.com/fr/tutorial/making-http-requests-in-python
-    request headers : 
+    request headers :
         https://scrapfly.io/blog/posts/python-requests-headers-guide
         https://requests.readthedocs.io/en/latest/user/quickstart/#custom-headers
-        
+
         Accept: what response formats the client can handle.
         Authorization: credentials or a token for accessing a protected resource.
 
         note ; c'est a pas parce qu'on met "Accept": "application/json" que le format
-               renvoyé sera en json. on informe juste le serveur que c'est notre méthode 
-               'préférée' mais si il peut pas il renverra un autre format 
-        
-        Bearer token : 
-        - https://stackoverflow.com/questions/29931671/making-an-api-call-in-python-with-an-api-that-requires-a-bearer-token
-        - https://www.askpython.com/python/api-calls-bearer-token-authentication
+               renvoyé sera en json. on informe juste le serveur que c'est notre méthode
+               'préférée' mais si il peut pas il renverra un autre format
+
+        Bearer token :
+            - https://stackoverflow.com/questions/29931671/making-an-api-call-in-python-with-an-api-that-requires-a-bearer-token
+            - https://www.askpython.com/python/api-calls-bearer-token-authentication
 
 env :
     j'ai repris un morceau de code de mon socialbot.
     pour plus d'infos ; https://pypi.org/project/python-dotenv/
 
-json:
+json :
     structure générale du JSON :
     ( je me suis aidé de l'IA pour ce bel affichage )
 
@@ -44,7 +44,7 @@ json:
         │   ├── cfa : None
         │   ├── erp : None
         │   ├── data1 à data6 : None
-        │   ├── data7 : str ### ELEARNING 
+        │   ├── data7 : str ### ELEARNING
         │   ├── data8 : str
         │   ├── region : None
         │   └── dataJson : str
@@ -56,20 +56,18 @@ json:
         ├── documentToSignUrlValidate : None
         └── documentToSignTextValidate : None
 
-datetime: hell
+datetime : hell
     https://docs.python.org/3/library/datetime.html
-    
+
     str -> date : https://www.geeksforgeeks.org/python/python-datetime-strptime-function/
                   https://www.programiz.com/python-programming/datetime/strptime
 
     timedelta : https://docs.python.org/3/library/datetime.html#datetime.timedelta
 
-
-
-refresh token: hell2
-    POST request : 
+refresh token : hell2
+    POST request :
         https://www.geeksforgeeks.org/python/python-requests-post-request-with-headers-and-body/
-    
+
     (1h30 pour le trouver ce bout de code ils l'ont bien caché (et jsais pas chercher) la prochaine fois j'utiliserais un paquet tracer)
                 getTokenByRefresh(e) {
                 return L1(
